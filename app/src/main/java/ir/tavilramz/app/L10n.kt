@@ -13,12 +13,12 @@ import java.util.Locale
 /** Persian digits ۰-۹. */
 private val FA_DIGITS = charArrayOf('۰', '۱', '۲', '۳', '۴', '۵', '۶', '۷', '۸', '۹')
 
-/** True while the app UI is in Persian; provided by TavilRamzApp. */
+/** True while the app UI is in Persian; provided by PasswordGeneratorApp. */
 val LocalFa: ProvidableCompositionLocal<Boolean> = staticCompositionLocalOf { true }
 
 /** Every user-facing string in Persian and English. */
 enum class L(val fa: String, val en: String) {
-    APP_NAME("تولید رمز", "TavilRamz"),
+    APP_NAME("تولید رمز", "PasswordGenerator"),
     APP_TAGLINE("ساخت رمز عبور امن و تصادفی", "Secure random passwords"),
     LENGTH("طول رمز", "Password length"),
     UPPERCASE("حروف بزرگ", "Uppercase"),

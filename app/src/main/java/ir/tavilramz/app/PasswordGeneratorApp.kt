@@ -70,7 +70,7 @@ import java.util.Locale
 
 /** Main screen: generator tab + archive tab, with a bottom navigation bar. */
 @Composable
-fun TavilRamzApp() {
+fun PasswordGeneratorApp() {
     val context = LocalContext.current
     val clipboard = LocalClipboardManager.current
     val snackbar = remember { SnackbarHostState() }

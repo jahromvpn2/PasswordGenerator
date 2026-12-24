@@ -1,4 +1,4 @@
-# تولید رمز (TavilRamz)
+# تولید رمز (PasswordGenerator)
 
 <div dir="rtl">
 
@@ -49,7 +49,7 @@
 ```
 app/src/main/java/ir/tavilramz/app/
 ├── MainActivity.kt        # نقطهٔ ورود + گیت قفل برنامه
-├── TavilRamzApp.kt        # صفحهٔ اصلی: نوار پایین، کارت رمز، تنظیمات طول/کاراکترها
+├── PasswordGeneratorApp.kt # صفحهٔ اصلی: نوار پایین، کارت رمز، تنظیمات طول/کاراکترها
 ├── ArchiveScreen.kt       # تب آرشیو: فهرست اسکرول‌شونده، نام دلخواه، کپی/حذف
 ├── PinLock.kt             # صفحهٔ قفل شش‌رقمی + دیالوگ تنظیم رمز ورود
 ├── SettingsDialog.kt      # تنظیمات: مدیریت قفل و نسخهٔ برنامه
@@ -72,7 +72,7 @@ app/src/main/java/ir/tavilramz/app/
 
 ---
 
-# TavilRamz (English)
+# PasswordGenerator (English)
 
 A free and open-source Android app that generates secure random passwords. Everything stays on the device — the app requests **no permissions at all**.
 

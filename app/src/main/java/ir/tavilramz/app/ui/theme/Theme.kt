@@ -40,7 +40,7 @@ private val LightColors = lightColorScheme(
 
 /** Follows the system light/dark setting by default. */
 @Composable
-fun TavilRamzTheme(
+fun PasswordGeneratorTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
     content: @Composable () -> Unit
 ) {
